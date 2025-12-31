@@ -1,0 +1,16 @@
+* CONSTRUCTOR
+
+# it is a special METHOD that same name as CLASS name.
+# does not have any return type/ data type.
+# it runs when OBJECT is created.
+
+* Objective:
+
+# to initialize the data members.
+# define a code which should be run before all methods.
+
+# if we do not add any constructor then JVM will add by 
+default no-argument constructor.
+
+# when we added any parameterized constructor then we should
+ need to added no-argument constructor
